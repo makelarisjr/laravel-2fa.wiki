@@ -20,8 +20,13 @@ Yubikey secret.
 
 Determines if the Google provider is enabled.
 
-# Other notable configuration variables (`config/laravel2fa.php`)
+# Other notable configuration variables
+(`config/laravel2fa.php`)
 
 ## default_redirect
 
-Specifies the route to which a user will be redirected after they suthenticate
+Specifies the route to which a user will be redirected after they authenticate.
+
+## routes_prefix
+
+Specifies the prefix for the routes of the package.
