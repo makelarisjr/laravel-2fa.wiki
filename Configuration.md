@@ -21,12 +21,20 @@ Yubikey secret.
 Determines if the Google provider is enabled.
 
 # Other notable configuration variables
-(`config/laravel2fa.php`)
+All configuration variables are contained in `config/laravel2fa.php`. If you do not see this file in your project's config folder you can publish it using `php artisan vendor:publish`.
 
-## default_redirect
+## default_redirect (string)
 
 Specifies the route to which a user will be redirected after they authenticate.
 
-## routes_prefix
+## routes_prefix (string)
 
 Specifies the prefix for the routes of the package.
+
+## register_routes (boolean)
+
+Specifies wether or nor the routes will be registered. You may want to turn this off only if you are implementing your own 2fs controllers & views.
+
+## register_middleware (boolean)
+
+Specifies wether or nor the middleware `otp` will be registered. You may want to turn this off only if you are implementing your own 2fs controllers & views.
